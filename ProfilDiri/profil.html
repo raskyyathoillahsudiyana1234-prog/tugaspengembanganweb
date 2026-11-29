@@ -157,7 +157,143 @@
             <p><strong>Jumlah SKS:</strong> 23</p>
         </section>
     </main>
+<!-- BAGIAN TUGAS PERTEMUAN 6: APLIKASI & PENJELASAN TEKNOLOGI -->
+<style>
+  .tugas6-section {
+    max-width: 960px;
+    margin: 40px auto 0;
+    padding: 0 20px;
+    color: #e2e8f0;
+  }
+  .tugas6-card {
+    background: #111c32;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    padding: 24px;
+  }
+  .tugas6-card h2 {
+    color: #60a5fa;
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+  }
+  .tugas6-desc {
+    color: #94a3b8;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 18px;
+  }
+  .tugas6-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .tugas6-btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .tugas6-btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+  }
+  .tugas6-btn-secondary {
+    background: #1e293b;
+    color: #60a5fa;
+    border: 1px solid #334155;
+  }
+  .tugas6-frame-wrap {
+    border: 1px solid #334155;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 24px;
+    background: #f4f6fb;
+  }
+  .tugas6-frame-wrap iframe {
+    width: 100%;
+    height: 520px;
+    border: none;
+    display: block;
+  }
+  .tugas6-subtitle {
+    color: #f8fafc;
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #334155;
+    padding-bottom: 8px;
+  }
+  .tugas6-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 14px;
+  }
+  .tugas6-item {
+    background: #0f172a;
+    border: 1px solid #1e293b;
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .tugas6-item h4 {
+    color: #60a5fa;
+    font-size: 0.98rem;
+    margin-bottom: 6px;
+  }
+  .tugas6-item p {
+    color: #cbd5e1;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    margin: 0;
+  }
+</style>
 
+<section id="tugas-pertemuan-6" class="tugas6-section">
+  <div class="tugas6-card">
+    <h2>Aplikasi Manajemen Tugas Kuliah (TypeScript &amp; Vite)</h2>
+    <p class="tugas6-desc">
+      Aplikasi web interaktif untuk mengelola daftar tugas kuliah (Tambah, Edit, Hapus, Tandai Selesai, dan Filter Status) yang dikembangkan menggunakan TypeScript, Vite, serta alur kerja Git &amp; GitHub.
+    </p>
+
+    <div class="tugas6-actions">
+      <a href="../tugas-kuliah/index.html" target="_blank" class="tugas6-btn tugas6-btn-primary">
+        Buka Aplikasi Layar Penuh
+      </a>
+      <a href="https://github.com/raskyyathoillahsudiyana1234-prog/tugas-kuliah-app" target="_blank" class="tugas6-btn tugas6-btn-secondary">
+        Lihat Source Code di GitHub
+      </a>
+    </div>
+
+    <div class="tugas6-frame-wrap">
+      <iframe src="../tugas-kuliah/index.html" title="Aplikasi Manajemen Tugas Kuliah"></iframe>
+    </div>
+
+    <h3 class="tugas6-subtitle">Ringkasan Teknologi &amp; Alur Pengembangan</h3>
+    <div class="tugas6-grid">
+      <div class="tugas6-item">
+        <h4>Git &amp; GitHub</h4>
+        <p>Sistem kontrol versi untuk mencatat riwayat perubahan kode, mengelola percabangan (<code>main</code> dan <code>feature/crud-tugas</code>), menyelesaikan <em>merge conflict</em>, serta melakukan sinkronisasi melalui <em>Pull Request</em>, <code>push</code>, dan <code>pull</code>.</p>
+      </div>
+      <div class="tugas6-item">
+        <h4>npm (Node Package Manager)</h4>
+        <p>Manajer paket untuk menginisialisasi proyek, mengelola dependensi melalui <code>package.json</code>, serta menjalankan skrip pengembangan (<code>npm run dev</code>) dan produksi (<code>npm run build</code>).</p>
+      </div>
+      <div class="tugas6-item">
+        <h4>TypeScript</h4>
+        <p><em>Superset</em> JavaScript dengan <em>static typing</em> (<em>primitive types</em>, <em>array</em>, <em>interface</em>, <em>type alias</em>, <em>union type</em>, dan <em>generics</em>) untuk memastikan keamanan tipe data dan mencegah galat sebelum kode dijalankan.</p>
+      </div>
+      <div class="tugas6-item">
+        <h4>Vite &amp; Environment Variables</h4>
+        <p><em>Build tool</em> modern dengan <em>Hot Module Replacement</em> (HMR) instan serta dukungan variabel lingkungan (<code>VITE_APP_NAME</code> &amp; <code>VITE_APP_VERSION</code> di file <code>.env</code>) yang diakses lewat <code>import.meta.env</code>.</p>
+      </div>
+      <div class="tugas6-item">
+        <h4>Peran Compiler, Transpiler &amp; Bundler</h4>
+        <p><strong>Compiler/Transpiler</strong> (<code>tsc</code> &amp; <code>esbuild</code>) mengubah kode TypeScript dan sintaks modern menjadi JavaScript standar yang dipahami browser, sedangkan <strong>Bundler</strong> (Rollup pada Vite) menggabungkan serta meminimalkan modul JS dan CSS menjadi berkas siap <em>deploy</em> di folder <code>dist</code>.</p>
+      </div>
+    </div>
+  </div>
+</section>
     <footer>
         <p>&copy; 2026 Rasky Athoillah Sudiyana Putra</p>
     </footer>
